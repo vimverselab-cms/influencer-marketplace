@@ -1,0 +1,16 @@
+{
+  "name": "Fanfold",
+  "tagline": "Creators, fanned out for your brand.",
+  "logo": {
+    "src": "/favicon.svg",
+    "alt": "Fanfold",
+    "title": null,
+    "width": 32,
+    "height": 32,
+    "loading": "eager"
+  },
+  "email": "hello@fanfold-creators.example",
+  "phone": "01712-000018",
+  "address": "Level 5, Shapla Tower, Road 11, Banani, Dhaka 1213",
+  "social": []
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Fanfold — Find Food, Beauty, Tech & Travel Creators in Bangladesh",
+  "description": "Discover sample creators by niche, platform, audience tier and city, shortlist your favourites and build a campaign brief with a live estimate. The team confirms every collab on WhatsApp.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": "https://images.unsplash.com/photo-1695408247109-3bf125ad0538?w=1200&h=630&q=80&auto=format&fit=crop",
+  "imageAlt": null,
+  "og": {
+    "title": "Fanfold — Creators, fanned out for your brand",
+    "description": "Discover sample creators by niche, platform, audience tier and city, shortlist your favourites and build a campaign brief with a live estimate. The team confirms every collab on WhatsApp.",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": "Fanfold — Creators, fanned out for your brand",
+    "description": "Discover sample creators by niche, platform, audience tier and city, shortlist your favourites and build a campaign brief with a live estimate. The team confirms every collab on WhatsApp."
+  },
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "Fanfold",
+    "url": "https://fanfold-creators.example/",
+    "description": "An influencer marketplace theme for Bangladesh with fictional sample creators.",
+    "potentialAction": {
+      "@type": "SearchAction",
+      "target": "https://fanfold-creators.example/creators?q={search_term_string}",
+      "query-input": "required name=search_term_string"
+    }
+  },
+  "head": [
+    "<meta name=\"theme-color\" content=\"#EFE9FF\">",
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\" type=\"image/svg+xml\">",
+    "<link rel=\"preconnect\" href=\"https://fonts.googleapis.com\">"
+  ]
+}

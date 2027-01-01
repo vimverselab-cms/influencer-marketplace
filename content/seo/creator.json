@@ -1,0 +1,37 @@
+{
+  "title": "Creator Profile — Reach, Audience & Rate Card | Fanfold",
+  "description": "See a sample creator's platforms, sample audience split, content style and rate card, then add deliverables to your campaign brief.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": "https://images.unsplash.com/photo-1695408247109-3bf125ad0538?w=1200&h=630&q=80&auto=format&fit=crop",
+  "imageAlt": null,
+  "og": {
+    "title": "Creator Profile — Reach, Audience & Rate Card | Fanfold",
+    "description": "See a sample creator's platforms, sample audience split, content style and rate card, then add deliverables to your campaign brief.",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": "Creator Profile — Reach, Audience & Rate Card | Fanfold",
+    "description": "See a sample creator's platforms, sample audience split, content style and rate card, then add deliverables to your campaign brief."
+  },
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "ProfilePage",
+    "name": "Sample creator profile on Fanfold",
+    "description": "A fictional creator profile with sample figures.",
+    "mainEntity": {
+      "@type": "Person",
+      "name": "Sample creator",
+      "description": "Fictional person used as sample data."
+    }
+  },
+  "head": [
+    "<meta name=\"theme-color\" content=\"#EFE9FF\">",
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\" type=\"image/svg+xml\">",
+    "<link rel=\"preconnect\" href=\"https://fonts.googleapis.com\">"
+  ]
+}

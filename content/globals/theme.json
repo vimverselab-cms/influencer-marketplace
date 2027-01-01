@@ -1,0 +1,18 @@
+{
+  "colors": {
+    "primary": "#FF4F8B",
+    "primaryContrast": "#2B1A4F",
+    "background": "#EFE9FF",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#E3D9FF",
+    "text": "#2B1A4F",
+    "muted": "#5E5180",
+    "border": "#D6CBF5"
+  },
+  "fonts": {
+    "heading": "'Unbounded', 'ui-sans-serif', system-ui, sans-serif",
+    "body": "'Plus Jakarta Sans', 'ui-sans-serif', system-ui, sans-serif"
+  },
+  "radius": "24px",
+  "containerWidth": "82.5rem"
+}

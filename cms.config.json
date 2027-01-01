@@ -1,0 +1,7 @@
+{
+  "version": 1,
+  "name": "Fanfold",
+  "siteUrl": "",
+  "contentDir": "content",
+  "blocksDir": "src/blocks"
+}

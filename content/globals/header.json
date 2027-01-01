@@ -1,0 +1,53 @@
+{
+  "links": [
+    {
+      "text": "Home",
+      "href": "/",
+      "target": null,
+      "rel": null,
+      "title": null
+    },
+    {
+      "text": "Campaign brief",
+      "href": "/campaign",
+      "target": null,
+      "rel": null,
+      "title": null
+    },
+    {
+      "text": "Creator",
+      "href": "/creator",
+      "target": null,
+      "rel": null,
+      "title": null
+    },
+    {
+      "text": "Creators",
+      "href": "/creators",
+      "target": null,
+      "rel": null,
+      "title": null
+    },
+    {
+      "text": "For creators",
+      "href": "/join",
+      "target": null,
+      "rel": null,
+      "title": null
+    },
+    {
+      "text": "Policies",
+      "href": "/policy",
+      "target": null,
+      "rel": null,
+      "title": null
+    }
+  ],
+  "cta": {
+    "text": "Home",
+    "href": "/",
+    "target": null,
+    "rel": null,
+    "title": null
+  }
+}

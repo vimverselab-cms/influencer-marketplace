@@ -1,0 +1,10 @@
+{
+  "siteName": "Fanfold",
+  "titleTemplate": "%s · Fanfold",
+  "defaultImage": "/og-default.png",
+  "defaultImageAlt": "Fanfold",
+  "locale": "en_US",
+  "twitterSite": null,
+  "head": [],
+  "schema": null
+}

@@ -1,0 +1,127 @@
+---
+// Migrated from creators.html. Texts, links and images live in content/data/creators.json.
+import data from '../../content/data/creators.json';
+import { createCms } from '../cms/attrs';
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const cms = createCms(data);
+---
+
+<BaseLayout
+  file="content/data/creators.json"
+  theme={{"lang":"en","htmlAttrs":{"dir":"ltr"},"bodyAttrs":{"data-page":"creators"},"styles":["https://fonts.googleapis.com/css2?family=Unbounded:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap","/assets/css/style.css","/theme-bridge.css"]}}
+>
+  <Fragment slot="head">
+    <script is:inline>(function(){try{var k='im.theme.v1',s=localStorage.getItem(k),d=s?s==='dark':matchMedia('(prefers-color-scheme: dark)').matches;var r=document.documentElement;if(d)r.classList.add('dark');document.querySelector('meta[name=theme-color]').setAttribute('content',d?'#150C29':'#EFE9FF');}catch(e){}})();</script>
+    <script is:inline src="https://cdn.tailwindcss.com"></script>
+    <script is:inline src="/assets/js/tailwind.config.js"></script>
+    <script is:inline src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  </Fragment>
+
+<div id="site-header"></div>
+
+<main id="main">
+  <section class="page-hero" aria-labelledby="dir-title">
+    <div class="container">
+      <nav class="crumbs" aria-label="Breadcrumb"><a {...cms.field('link1', 'link')}><span data-cms-text>{cms.text('link1.text')}</span></a><i data-lucide="chevron-right" class="h-3.5 w-3.5" aria-hidden="true"></i><span aria-current="page" {...cms.field('text1', 'text')}>{cms.text('text1')}</span></nav>
+      <div class="page-hero-grid">
+        <div>
+          <p {...cms.field('text2', 'text', { class: "washi mt-6" })}>{cms.text('text2')}</p>
+          <h1 id="dir-title" class="h-display h-display--page mt-4"><span {...cms.field('text3', 'text')}>{cms.text('text3')}</span> <span {...cms.field('text4', 'text', { class: "marker" })}>{cms.text('text4')}</span></h1>
+        </div>
+        <p {...cms.field('text5', 'text', { class: "lede" })}>{cms.text('text5')}</p>
+      </div>
+      <form class="hero-search hero-search--page mt-8" role="search" id="dir-search" action="/creators" method="get">
+        <i data-lucide="search" class="h-5 w-5 shrink-0 text-muted" aria-hidden="true"></i>
+        <label for="q" {...cms.field('text6', 'text', { class: "sr-only" })}>{cms.text('text6')}</label>
+        <input id="q" name="q" type="search" placeholder="Name, @handle, niche, city or style" enterkeyhint="search" autocomplete="off" />
+        <button type="submit" {...cms.field('text7', 'text', { class: "btn btn-primary" })}>{cms.text('text7')}</button>
+      </form>
+    </div>
+  </section>
+
+  <section class="section-tight pt-6" aria-label="Creator directory">
+    <div class="container dir-grid">
+      <div class="filter-sheet" id="filter-sheet" data-static-lg aria-labelledby="filters-title">
+        <div class="overlay-scrim lg:hidden" data-close="filter-sheet"></div>
+        <form class="filter-panel" id="filters" aria-labelledby="filters-title">
+          <div class="flex items-center justify-between gap-3">
+            <h2 id="filters-title" {...cms.field('text8', 'text', { class: "h-card" })}>{cms.text('text8')}</h2>
+            <button type="button" class="icon-btn lg:hidden" data-close="filter-sheet" aria-label="Close filters"><i data-lucide="x" class="h-5 w-5" aria-hidden="true"></i></button>
+          </div>
+
+          <fieldset class="filter-group">
+            <legend {...cms.field('text9', 'text')}>{cms.text('text9')}</legend>
+            <div class="check-chips" id="f-niche"></div>
+          </fieldset>
+          <fieldset class="filter-group">
+            <legend {...cms.field('text10', 'text')}>{cms.text('text10')}</legend>
+            <div class="check-chips" id="f-platform"></div>
+          </fieldset>
+          <fieldset class="filter-group">
+            <legend {...cms.field('text11', 'text')}>{cms.text('text11')}</legend>
+            <div class="check-chips" id="f-tier"></div>
+          </fieldset>
+          <div class="filter-group">
+            <label for="f-city" {...cms.field('text12', 'text', { class: "filter-label" })}>{cms.text('text12')}</label>
+            <select id="f-city" name="city" class="field">
+              <option value="">Any city</option>
+            </select>
+          </div>
+          <fieldset class="filter-group">
+            <legend {...cms.field('text13', 'text')}>{cms.text('text13')}</legend>
+            <div class="radio-pills" id="f-lang">
+              <label><input type="radio" name="lang" value="" checked /><span {...cms.field('text14', 'text')}>{cms.text('text14')}</span></label>
+              <label><input type="radio" name="lang" value="bn" /><span {...cms.field('text15', 'text')}>{cms.text('text15')}</span></label>
+              <label><input type="radio" name="lang" value="en" /><span {...cms.field('text16', 'text')}>{cms.text('text16')}</span></label>
+              <label><input type="radio" name="lang" value="both" /><span {...cms.field('text17', 'text')}>{cms.text('text17')}</span></label>
+            </div>
+          </fieldset>
+          <fieldset class="filter-group">
+            <legend {...cms.field('text18', 'text')}>{cms.text('text18')}</legend>
+            <div class="radio-list" id="f-rate"></div>
+          </fieldset>
+          <div class="filter-actions">
+            <button type="button" id="filters-reset" {...cms.field('text19', 'text', { class: "btn btn-ghost btn-sm" })}>{cms.text('text19')}</button>
+            <button type="button" class="btn btn-primary btn-sm lg:hidden" data-close="filter-sheet"><span id="sheet-show">Show creators</span></button>
+          </div>
+        </form>
+      </div>
+
+      <div class="min-w-0">
+        <div class="dir-toolbar">
+          <p class="result-count" id="result-count" aria-live="polite">Loading creators…</p>
+          <div class="flex items-center gap-2">
+            <button type="button" class="btn btn-ghost btn-sm lg:hidden" data-open="filter-sheet" aria-controls="filter-sheet" aria-expanded="false"><i data-lucide="sliders-horizontal" class="h-4 w-4" aria-hidden="true"></i><span {...cms.field('text20', 'text')}>{cms.text('text20')}</span><span class="count-badge" id="filter-count">0</span></button>
+            <label for="sort" {...cms.field('text21', 'text', { class: "sr-only" })}>{cms.text('text21')}</label>
+            <select id="sort" class="field field--sm">
+              <option value="recommended">Recommended</option>
+              <option value="rate">Lowest starting rate</option>
+              <option value="audience">Largest audience</option>
+              <option value="er">Highest sample engagement</option>
+              <option value="new">Newest on the board</option>
+            </select>
+          </div>
+        </div>
+        <div class="active-chips" id="active-chips"></div>
+        <div class="creator-grid" id="creator-grid"></div>
+        <div class="empty-card" id="empty-state" hidden>
+          <span {...cms.field('text22', 'text', { class: "sticker sticker--mint tilt-l" })}>{cms.text('text22')}</span>
+          <h2 {...cms.field('text23', 'text', { class: "h-card mt-5" })}>{cms.text('text23')}</h2>
+          <p {...cms.field('text24', 'text', { class: "mt-2 text-muted" })}>{cms.text('text24')}</p>
+          <div class="mt-4 flex flex-wrap justify-center gap-2" id="empty-suggest"></div>
+          <button type="button" id="empty-reset" {...cms.field('text25', 'text', { class: "btn btn-primary btn-sm mt-6" })}>{cms.text('text25')}</button>
+        </div>
+        <p {...cms.field('text26', 'text', { class: "mt-10 text-sm text-muted" })}>{cms.text('text26')}</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div id="site-footer"></div>
+<script is:inline src="/assets/js/config.js"></script>
+<script is:inline src="/assets/js/data.js"></script>
+<script is:inline src="/assets/js/market.js"></script>
+<script is:inline src="/assets/js/creators.js"></script>
+
+</BaseLayout>

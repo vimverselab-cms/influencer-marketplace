@@ -1,0 +1,173 @@
+---
+// Migrated from creator.html. Texts, links and images live in content/data/creator.json.
+import data from '../../content/data/creator.json';
+import { createCms } from '../cms/attrs';
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const cms = createCms(data);
+---
+
+<BaseLayout
+  file="content/data/creator.json"
+  theme={{"lang":"en","htmlAttrs":{"dir":"ltr"},"bodyAttrs":{"data-page":"creator"},"styles":["https://fonts.googleapis.com/css2?family=Unbounded:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap","/assets/css/style.css","/theme-bridge.css"]}}
+>
+  <Fragment slot="head">
+    <script is:inline>(function(){try{var k='im.theme.v1',s=localStorage.getItem(k),d=s?s==='dark':matchMedia('(prefers-color-scheme: dark)').matches;var r=document.documentElement;if(d)r.classList.add('dark');document.querySelector('meta[name=theme-color]').setAttribute('content',d?'#150C29':'#EFE9FF');}catch(e){}})();</script>
+    <script is:inline src="https://cdn.tailwindcss.com"></script>
+    <script is:inline src="/assets/js/tailwind.config.js"></script>
+    <script is:inline src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  </Fragment>
+
+<div id="site-header"></div>
+
+<main id="main">
+  <div id="profile">
+    <section class="page-hero page-hero--profile" aria-labelledby="pf-name">
+      <div class="container">
+        <nav class="crumbs" aria-label="Breadcrumb"><a {...cms.field('link1', 'link')}><span data-cms-text>{cms.text('link1.text')}</span></a><i data-lucide="chevron-right" class="h-3.5 w-3.5" aria-hidden="true"></i><a {...cms.field('link2', 'link')}><span data-cms-text>{cms.text('link2.text')}</span></a><i data-lucide="chevron-right" class="h-3.5 w-3.5" aria-hidden="true"></i><span aria-current="page" id="pf-crumb">Creator</span></nav>
+        <div class="profile-grid mt-8">
+          <div class="profile-print" id="pf-print"></div>
+          <div class="min-w-0">
+            <div class="flex flex-wrap items-center gap-2" id="pf-stickers"></div>
+            <h1 id="pf-name" class="h-display h-display--page mt-4">Creator</h1>
+            <p class="profile-handle" id="pf-handle"></p>
+            <p class="lede mt-5" id="pf-bio"></p>
+            <div class="mt-5 flex flex-wrap gap-2" id="pf-styles"></div>
+            <dl class="profile-facts" id="pf-facts"></dl>
+            <div class="mt-7 flex flex-wrap gap-3" id="pf-actions"></div>
+            <p class="sample-note mt-5"><i data-lucide="info" class="h-4 w-4" aria-hidden="true"></i><span {...cms.field('text1', 'text')}>{cms.text('text1')}</span></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-tight" aria-labelledby="reach-title">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p {...cms.field('text2', 'text', { class: "washi" })}>{cms.text('text2')}</p>
+            <h2 id="reach-title" {...cms.field('text3', 'text', { class: "h-section mt-4" })}>{cms.text('text3')}</h2>
+          </div>
+          <p {...cms.field('text4', 'text', { class: "text-sm text-muted max-w-sm" })}>{cms.text('text4')}</p>
+        </div>
+        <div class="reach-grid">
+          <div class="panel" id="pf-platforms"></div>
+          <div class="panel" id="pf-audience"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-tight on-deep" aria-labelledby="work-title">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p {...cms.field('text5', 'text', { class: "washi washi--mint" })}>{cms.text('text5')}</p>
+            <h2 id="work-title" {...cms.field('text6', 'text', { class: "h-section mt-4" })}>{cms.text('text6')}</h2>
+          </div>
+          <p {...cms.field('text7', 'text', { class: "text-sm text-muted max-w-sm" })}>{cms.text('text7')}</p>
+        </div>
+        <ul class="work-wall" id="pf-shots" role="list"></ul>
+      </div>
+    </section>
+
+    <section class="section-tight" id="rates" aria-labelledby="rates-title">
+      <div class="container">
+        <div class="rates-grid">
+          <div>
+            <p {...cms.field('text8', 'text', { class: "washi" })}>{cms.text('text8')}</p>
+            <h2 id="rates-title" {...cms.field('text9', 'text', { class: "h-section mt-4" })}>{cms.text('text9')}</h2>
+            <p {...cms.field('text10', 'text', { class: "lede mt-4" })}>{cms.text('text10')}</p>
+            <div class="rate-sum" aria-live="polite">
+              <span {...cms.field('text11', 'text', { class: "text-xs font-bold uppercase tracking-[.12em] text-muted" })}>{cms.text('text11')}</span>
+              <span class="rate-sum-total" id="pf-rate-total">৳0</span>
+              <span class="text-sm text-muted" id="pf-rate-count">Nothing picked yet</span>
+            </div>
+            <div class="mt-5 flex flex-wrap gap-3">
+              <button type="button" class="btn btn-primary" id="pf-add"><span id="pf-add-label">Add to brief</span><i data-lucide="arrow-right" class="h-4 w-4" aria-hidden="true"></i></button>
+              <a id="pf-open-brief" hidden {...cms.field('link3', 'link', { class: "btn btn-ghost" })}><span data-cms-text>{cms.text('link3.text')}</span></a>
+            </div>
+            <p class="field-error mt-3" id="pf-add-error" hidden></p>
+          </div>
+          <ul class="rate-list" id="pf-rates" role="list"></ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-tight" aria-labelledby="ideas-title">
+      <div class="container">
+        <div class="ideas-grid">
+          <div class="panel panel--pink">
+            <h2 id="ideas-title" {...cms.field('text12', 'text', { class: "h-card" })}>{cms.text('text12')}</h2>
+            <ul class="idea-list" id="pf-ideas" role="list"></ul>
+          </div>
+          <div class="panel">
+            <h2 {...cms.field('text13', 'text', { class: "h-card" })}>{cms.text('text13')}</h2>
+            <ul class="idea-list" id="pf-collabs" role="list"></ul>
+            <p {...cms.field('text14', 'text', { class: "mt-4 text-xs text-muted" })}>{cms.text('text14')}</p>
+            <a id="pf-ask" {...cms.field('link4', 'link', { class: "btn btn-ghost btn-sm mt-5" })}><i data-lucide="message-circle" class="h-4 w-4" aria-hidden="true"></i><span data-cms-text>{cms.text('link4.text')}</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-tight on-deep" aria-labelledby="similar-title">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p {...cms.field('text15', 'text', { class: "washi washi--mint" })}>{cms.text('text15')}</p>
+            <h2 id="similar-title" {...cms.field('text16', 'text', { class: "h-section mt-4" })}>{cms.text('text16')}</h2>
+          </div>
+          <div class="rail-controls">
+            <button type="button" class="icon-btn" data-rail="prev" data-target="pf-similar" aria-label="Scroll similar creators left"><i data-lucide="arrow-left" class="h-5 w-5" aria-hidden="true"></i></button>
+            <button type="button" class="icon-btn" data-rail="next" data-target="pf-similar" aria-label="Scroll similar creators right"><i data-lucide="arrow-right" class="h-5 w-5" aria-hidden="true"></i></button>
+          </div>
+        </div>
+        <div class="rail" id="pf-similar" role="list" aria-label="Similar creators"></div>
+      </div>
+    </section>
+
+    <div class="sticky-bar lg:hidden" id="pf-sticky">
+      <div class="container flex items-center gap-3">
+        <span id="pf-sticky-heart"></span>
+        <a {...cms.field('link5', 'link', { class: "btn btn-primary flex-1 justify-center" })}><span data-cms-text>{cms.text('link5.text')}</span><i data-lucide="arrow-down" class="h-4 w-4" aria-hidden="true"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <section class="section" id="not-found" hidden aria-labelledby="nf-title">
+    <div class="container">
+      <div class="empty-card empty-card--big">
+        <span {...cms.field('text17', 'text', { class: "sticker sticker--pink tilt-l" })}>{cms.text('text17')}</span>
+        <h1 id="nf-title" {...cms.field('text18', 'text', { class: "h-section mt-6" })}>{cms.text('text18')}</h1>
+        <p {...cms.field('text19', 'text', { class: "lede mx-auto mt-4" })}>{cms.text('text19')}</p>
+        <div class="mt-7 flex flex-wrap justify-center gap-3">
+          <a {...cms.field('link6', 'link', { class: "btn btn-primary" })}><span data-cms-text>{cms.text('link6.text')}</span></a>
+          <a {...cms.field('link7', 'link', { class: "btn btn-ghost" })}><span data-cms-text>{cms.text('link7.text')}</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="overlay" id="lightbox" hidden aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="lb-caption">
+    <div class="overlay-scrim" data-close="lightbox"></div>
+    <div class="lightbox">
+      <button type="button" class="icon-btn lightbox-close" data-close="lightbox" aria-label="Close enlarged photo"><i data-lucide="x" class="h-5 w-5" aria-hidden="true"></i></button>
+      <figure class="lightbox-print">
+        <img id="lb-img" onerror="this.onerror=null;this.src='/assets/img/fallback.svg'" {...cms.field('image1', 'image')} />
+        <figcaption><span id="lb-caption">Photo</span><span class="lb-count" id="lb-count">1 / 4</span></figcaption>
+      </figure>
+      <div class="lightbox-nav">
+        <button type="button" class="icon-btn" id="lb-prev" aria-label="Previous photo"><i data-lucide="arrow-left" class="h-5 w-5" aria-hidden="true"></i></button>
+        <button type="button" class="icon-btn" id="lb-next" aria-label="Next photo"><i data-lucide="arrow-right" class="h-5 w-5" aria-hidden="true"></i></button>
+      </div>
+    </div>
+  </div>
+</main>
+
+<div id="site-footer"></div>
+<script is:inline src="/assets/js/config.js"></script>
+<script is:inline src="/assets/js/data.js"></script>
+<script is:inline src="/assets/js/market.js"></script>
+<script is:inline src="/assets/js/creator.js"></script>
+
+</BaseLayout>

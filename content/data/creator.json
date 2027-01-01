@@ -1,0 +1,78 @@
+{
+  "link1": {
+    "text": "Home",
+    "href": "/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link2": {
+    "text": "Creators",
+    "href": "/creators",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text1": "Sample profile for this theme. The person is fictional and the photos are stock.",
+  "text2": "Reach",
+  "text3": "Where they post, who watches.",
+  "text4": "All audience figures are samples. Ask the team for the creator’s own recent screenshots before you confirm.",
+  "text5": "Work wall",
+  "text6": "The kind of content they make.",
+  "text7": "Stock photos showing the niche. Tap a print to enlarge it.",
+  "text8": "Rate card",
+  "text9": "Pick what you need.",
+  "text10": "Sample prices per piece, before our service fee and VAT. Choose quantities here, then fine-tune everything in your brief.",
+  "text11": "Selected",
+  "link3": {
+    "text": "Open brief",
+    "href": "/campaign",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text12": "Good for campaigns like…",
+  "text13": "Collab types done before",
+  "text14": "Described generally. We never name past brands on a creator card.",
+  "link4": {
+    "text": "Ask the team",
+    "href": "/",
+    "target": "_blank",
+    "rel": "noopener",
+    "title": null
+  },
+  "text15": "Also on the board",
+  "text16": "Similar creators",
+  "link5": {
+    "text": "Pick deliverables",
+    "href": "#rates",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text17": "404 print",
+  "text18": "This creator isn’t on the board.",
+  "text19": "The link may be old, or the profile was removed from the sample data. Browse everyone instead.",
+  "link6": {
+    "text": "Browse creators",
+    "href": "/creators",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link7": {
+    "text": "Back home",
+    "href": "/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "image1": {
+    "src": "/assets/img/fallback.svg",
+    "alt": "",
+    "title": null,
+    "width": 900,
+    "height": 900,
+    "loading": "lazy"
+  }
+}

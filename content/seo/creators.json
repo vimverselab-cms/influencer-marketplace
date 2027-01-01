@@ -1,0 +1,37 @@
+{
+  "title": "All Creators — Filter by Niche, Platform, Tier & City | Fanfold",
+  "description": "Search 24 sample creators across food, beauty, fashion, tech, travel, fitness, family, study, comedy and home. Filter by platform, audience tier, city, language and starting rate.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": "https://images.unsplash.com/photo-1695408247109-3bf125ad0538?w=1200&h=630&q=80&auto=format&fit=crop",
+  "imageAlt": null,
+  "og": {
+    "title": "All Creators — Filter by Niche, Platform, Tier & City | Fanfold",
+    "description": "Search 24 sample creators across food, beauty, fashion, tech, travel, fitness, family, study, comedy and home. Filter by platform, audience tier, city, language and starting rate.",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": "All Creators — Filter by Niche, Platform, Tier & City | Fanfold",
+    "description": "Search 24 sample creators across food, beauty, fashion, tech, travel, fitness, family, study, comedy and home. Filter by platform, audience tier, city, language and starting rate."
+  },
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "name": "Creators on Fanfold",
+    "description": "Fictional sample creators with sample audience figures and rates.",
+    "mainEntity": {
+      "@type": "ItemList",
+      "name": "Creators",
+      "itemListOrder": "https://schema.org/ItemListUnordered"
+    }
+  },
+  "head": [
+    "<meta name=\"theme-color\" content=\"#EFE9FF\">",
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\" type=\"image/svg+xml\">",
+    "<link rel=\"preconnect\" href=\"https://fonts.googleapis.com\">"
+  ]
+}

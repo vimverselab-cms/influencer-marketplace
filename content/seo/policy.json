@@ -1,0 +1,32 @@
+{
+  "title": "Privacy, Brand & Creator Terms, Ad Labels | Fanfold",
+  "description": "How Fanfold handles your details, the terms for brands and creators, our ad-label and content rules, and the sample-data notice for this theme.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": "https://images.unsplash.com/photo-1695408247109-3bf125ad0538?w=1200&h=630&q=80&auto=format&fit=crop",
+  "imageAlt": null,
+  "og": {
+    "title": "Privacy, Brand & Creator Terms, Ad Labels | Fanfold",
+    "description": "How Fanfold handles your details, the terms for brands and creators, our ad-label and content rules, and the sample-data notice for this theme.",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": "Privacy, Brand & Creator Terms, Ad Labels | Fanfold",
+    "description": "How Fanfold handles your details, the terms for brands and creators, our ad-label and content rules, and the sample-data notice for this theme."
+  },
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Fanfold policies",
+    "description": "Privacy, brand terms, creator terms, disclosure rules and sample data notice."
+  },
+  "head": [
+    "<meta name=\"theme-color\" content=\"#EFE9FF\">",
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\" type=\"image/svg+xml\">",
+    "<link rel=\"preconnect\" href=\"https://fonts.googleapis.com\">"
+  ]
+}

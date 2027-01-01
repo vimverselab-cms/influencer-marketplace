@@ -1,0 +1,133 @@
+---
+// Migrated from policy.html. Texts, links and images live in content/data/policy.json.
+import data from '../../content/data/policy.json';
+import { createCms } from '../cms/attrs';
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const cms = createCms(data);
+---
+
+<BaseLayout
+  file="content/data/policy.json"
+  theme={{"lang":"en","htmlAttrs":{"dir":"ltr"},"bodyAttrs":{"data-page":"policy"},"styles":["https://fonts.googleapis.com/css2?family=Unbounded:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap","/assets/css/style.css","/theme-bridge.css"]}}
+>
+  <Fragment slot="head">
+    <script is:inline>(function(){try{var k='im.theme.v1',s=localStorage.getItem(k),d=s?s==='dark':matchMedia('(prefers-color-scheme: dark)').matches;var r=document.documentElement;if(d)r.classList.add('dark');document.querySelector('meta[name=theme-color]').setAttribute('content',d?'#150C29':'#EFE9FF');}catch(e){}})();</script>
+    <script is:inline src="https://cdn.tailwindcss.com"></script>
+    <script is:inline src="/assets/js/tailwind.config.js"></script>
+    <script is:inline src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  </Fragment>
+
+<div id="site-header"></div>
+
+<main id="main">
+  <section class="page-hero" aria-labelledby="policy-title">
+    <div class="container">
+      <nav class="crumbs" aria-label="Breadcrumb"><a {...cms.field('link1', 'link')}><span data-cms-text>{cms.text('link1.text')}</span></a><i data-lucide="chevron-right" class="h-3.5 w-3.5" aria-hidden="true"></i><span aria-current="page" {...cms.field('text1', 'text')}>{cms.text('text1')}</span></nav>
+      <p {...cms.field('text2', 'text', { class: "washi mt-6" })}>{cms.text('text2')}</p>
+      <h1 id="policy-title" class="h-display h-display--page mt-4"><span {...cms.field('text3', 'text')}>{cms.text('text3')}</span> <span {...cms.field('text4', 'text', { class: "marker" })}>{cms.text('text4')}</span></h1>
+      <p {...cms.field('text5', 'text', { class: "lede mt-5" })}>{cms.text('text5')}</p>
+      <p {...cms.field('text6', 'text', { class: "mt-4 text-sm text-muted" })}>{cms.text('text6')}</p>
+    </div>
+  </section>
+
+  <section class="section-tight pt-6">
+    <div class="container policy-grid">
+      <nav class="toc" aria-label="On this page" id="policy-toc">
+        <a data-toc="privacy" {...cms.field('link2', 'link')}><span class="num"><span data-cms-text>{cms.text('link2.text')}</span></span><span><span {...cms.field('text7', 'text')}>{cms.text('text7')}</span></span></a>
+        <a data-toc="brands" {...cms.field('link3', 'link')}><span class="num"><span data-cms-text>{cms.text('link3.text')}</span></span><span><span {...cms.field('text8', 'text')}>{cms.text('text8')}</span></span></a>
+        <a data-toc="creators" {...cms.field('link4', 'link')}><span class="num"><span data-cms-text>{cms.text('link4.text')}</span></span><span><span {...cms.field('text9', 'text')}>{cms.text('text9')}</span></span></a>
+        <a data-toc="disclosure" {...cms.field('link5', 'link')}><span class="num"><span data-cms-text>{cms.text('link5.text')}</span></span><span><span {...cms.field('text10', 'text')}>{cms.text('text10')}</span></span></a>
+        <a data-toc="sample" {...cms.field('link6', 'link')}><span class="num"><span data-cms-text>{cms.text('link6.text')}</span></span><span><span {...cms.field('text11', 'text')}>{cms.text('text11')}</span></span></a>
+      </nav>
+
+      <div class="prose min-w-0">
+        <section id="privacy" aria-labelledby="h-privacy" tabindex="-1">
+          <p {...cms.field('text12', 'text', { class: "prose-label" })}>{cms.text('text12')}</p>
+          <h2 id="h-privacy" {...cms.field('text13', 'text')}>{cms.text('text13')}</h2>
+          <h3 {...cms.field('text14', 'text')}>{cms.text('text14')}</h3>
+          <p {...cms.field('text15', 'text')}>{cms.text('text15')}</p>
+          <h3 {...cms.field('text16', 'text')}>{cms.text('text16')}</h3>
+          <p {...cms.field('text17', 'text')}>{cms.text('text17')}</p>
+          <h3 {...cms.field('text18', 'text')}>{cms.text('text18')}</h3>
+          <ul>
+            <li {...cms.field('text19', 'text')}>{cms.text('text19')}</li>
+            <li {...cms.field('text20', 'text')}>{cms.text('text20')}</li>
+          </ul>
+          <p {...cms.field('text21', 'text')}>{cms.text('text21')}</p>
+        </section>
+
+        <section id="brands" aria-labelledby="h-brands" tabindex="-1">
+          <p {...cms.field('text22', 'text', { class: "prose-label" })}>{cms.text('text22')}</p>
+          <h2 id="h-brands" {...cms.field('text23', 'text')}>{cms.text('text23')}</h2>
+          <h3 {...cms.field('text24', 'text')}>{cms.text('text24')}</h3>
+          <p {...cms.field('text25', 'text')}>{cms.text('text25')}</p>
+          <h3 {...cms.field('text26', 'text')}>{cms.text('text26')}</h3>
+          <table>
+            <thead><tr><th scope="col" {...cms.field('text27', 'text')}>{cms.text('text27')}</th><th scope="col" {...cms.field('text28', 'text')}>{cms.text('text28')}</th></tr></thead>
+            <tbody>
+              <tr><td {...cms.field('text29', 'text')}>{cms.text('text29')}</td><td {...cms.field('text30', 'text')}>{cms.text('text30')}</td></tr>
+              <tr><td {...cms.field('text31', 'text')}>{cms.text('text31')}</td><td {...cms.field('text32', 'text')}>{cms.text('text32')}</td></tr>
+              <tr><td {...cms.field('text33', 'text')}>{cms.text('text33')}</td><td {...cms.field('text34', 'text')}>{cms.text('text34')}</td></tr>
+              <tr><td {...cms.field('text35', 'text')}>{cms.text('text35')}</td><td {...cms.field('text36', 'text')}>{cms.text('text36')}</td></tr>
+              <tr><td {...cms.field('text37', 'text')}>{cms.text('text37')}</td><td {...cms.field('text38', 'text')}>{cms.text('text38')}</td></tr>
+              <tr><td {...cms.field('text39', 'text')}>{cms.text('text39')}</td><td {...cms.field('text40', 'text')}>{cms.text('text40')}</td></tr>
+            </tbody>
+          </table>
+          <h3 {...cms.field('text41', 'text')}>{cms.text('text41')}</h3>
+          <p {...cms.field('text42', 'text')}>{cms.text('text42')}</p>
+          <h3 {...cms.field('text43', 'text')}>{cms.text('text43')}</h3>
+          <ul>
+            <li {...cms.field('text44', 'text')}>{cms.text('text44')}</li>
+            <li {...cms.field('text45', 'text')}>{cms.text('text45')}</li>
+            <li {...cms.field('text46', 'text')}>{cms.text('text46')}</li>
+          </ul>
+        </section>
+
+        <section id="creators" aria-labelledby="h-creators" tabindex="-1">
+          <p {...cms.field('text47', 'text', { class: "prose-label" })}>{cms.text('text47')}</p>
+          <h2 id="h-creators" {...cms.field('text48', 'text')}>{cms.text('text48')}</h2>
+          <h3 {...cms.field('text49', 'text')}>{cms.text('text49')}</h3>
+          <p {...cms.field('text50', 'text')}>{cms.text('text50')}</p>
+          <h3 {...cms.field('text51', 'text')}>{cms.text('text51')}</h3>
+          <p {...cms.field('text52', 'text')}>{cms.text('text52')}</p>
+          <h3 {...cms.field('text53', 'text')}>{cms.text('text53')}</h3>
+          <ul>
+            <li {...cms.field('text54', 'text')}>{cms.text('text54')}</li>
+            <li {...cms.field('text55', 'text')}>{cms.text('text55')}</li>
+            <li {...cms.field('text56', 'text')}>{cms.text('text56')}</li>
+            <li {...cms.field('text57', 'text')}>{cms.text('text57')}</li>
+          </ul>
+        </section>
+
+        <section id="disclosure" aria-labelledby="h-disclosure" tabindex="-1">
+          <p {...cms.field('text58', 'text', { class: "prose-label" })}>{cms.text('text58')}</p>
+          <h2 id="h-disclosure" {...cms.field('text59', 'text')}>{cms.text('text59')}</h2>
+          <p {...cms.field('text60', 'text')}>{cms.text('text60')}</p>
+          <h3 {...cms.field('text61', 'text')}>{cms.text('text61')}</h3>
+          <ul>
+            <li {...cms.field('text62', 'text')}>{cms.text('text62')}</li>
+            <li {...cms.field('text63', 'text')}>{cms.text('text63')}</li>
+            <li {...cms.field('text64', 'text')}>{cms.text('text64')}</li>
+            <li {...cms.field('text65', 'text')}>{cms.text('text65')}</li>
+          </ul>
+        </section>
+
+        <section id="sample" aria-labelledby="h-sample" tabindex="-1">
+          <p {...cms.field('text66', 'text', { class: "prose-label" })}>{cms.text('text66')}</p>
+          <h2 id="h-sample" {...cms.field('text67', 'text')}>{cms.text('text67')}</h2>
+          <p {...cms.field('text68', 'text')}>{cms.text('text68')}</p>
+          <p {...cms.field('text69', 'text')}>{cms.text('text69')}</p>
+        </section>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div id="site-footer"></div>
+<script is:inline src="/assets/js/config.js"></script>
+<script is:inline src="/assets/js/data.js"></script>
+<script is:inline src="/assets/js/market.js"></script>
+<script is:inline src="/assets/js/policy.js"></script>
+
+</BaseLayout>
