@@ -1,6 +1,6 @@
 {
   "siteName": "Fanfold",
-  "titleTemplate": "%s · Fanfold",
+  "titleTemplate": "%s",
   "defaultImage": "/og-default.png",
   "defaultImageAlt": "Fanfold",
   "locale": "en_US",

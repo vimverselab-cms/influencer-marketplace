@@ -22,7 +22,10 @@ interface Props {
 }
 
 const { title, noindex, bare = false, theme } = Astro.props;
-const route = normalizeRoute(Astro.props.route ?? Astro.url.pathname);
+/** Routes are looked up without the deploy base (e.g. /repo on GitHub Pages). */
+const basePrefix = import.meta.env.BASE_URL.replace(/\/+$/, '');
+const rawPath = Astro.props.route ?? Astro.url.pathname;
+const route = normalizeRoute(basePrefix && rawPath.startsWith(basePrefix) ? rawPath.slice(basePrefix.length) || '/' : rawPath);
 const page = pageByRoute(route);
 const contentFile = Astro.props.file ?? page?.file;
 /** For themes that write rgb(var(--x)): theme.json hex colours become "r g b" channels. */
